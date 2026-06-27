@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Examen Resuelta: Ingeniería de Software II</title>
+    <!-- CSS Estilos -->
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <h1>Ingeniería de Software II</h1>
+                <span>UJCV - Periodo II - 2026</span>
+            </div>
+            
+            <div class="student-info">
+                <div class="info-title">Estudiante</div>
+                <div class="info-name">Denis Alejandro Orellana</div>
+                <div class="info-id">Cuenta: 2023220063</div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item active" data-target="home">
+                    <button><i class="fa-solid fa-house"></i>Inicio / Resumen</button>
+                </li>
+                <li class="nav-item" data-target="section-1">
+                    <button><i class="fa-solid fa-circle-check"></i>Sección I: V / F</button>
+                </li>
+                <li class="nav-item" data-target="section-2">
+                    <button><i class="fa-solid fa-pen-to-square"></i>Sección II: Completar</button>
+                </li>
+                <li class="nav-item" data-target="section-3">
+                    <button><i class="fa-solid fa-list-ol"></i>Sección III: Enumeración</button>
+                </li>
+                <li class="nav-item" data-target="section-4">
+                    <button><i class="fa-solid fa-file-lines"></i>Sección IV: Expositivas</button>
+                </li>
+            </ul>
+            
+            <div class="sidebar-footer">
+                Catedrático: Ing. R. Fernandez
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            
+            <!-- HOME / OVERVIEW SECTION -->
+            <section id="home" class="content-section active">
+                <h2 class="section-title">Guía de Estudio Resuelta</h2>
+                <p class="section-desc">Respuestas correctas y justificaciones detalladas para el Examen de Ingeniería de Software II.</p>
+                
+                <div class="card">
+                    <h3 style="font-family: 'Outfit', sans-serif; font-size: 1.5rem; margin-bottom: 1rem; color: var(--accent-purple);">¡Bienvenido, Denis!</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Esta plataforma ha sido actualizada con todas las respuestas correctas del examen para que puedas repasar las explicaciones clave:</p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+                        <div style="background: var(--bg-tertiary); padding: 1.25rem; border-radius: var(--border-radius); border: 1px solid var(--border-color);">
+                            <div style="color: var(--accent-cyan); font-size: 1.8rem; margin-bottom: 0.8rem;"><i class="fa-solid fa-circle-question"></i></div>
+                            <h4 style="margin-bottom: 0.5rem; font-family: 'Outfit', sans-serif;">Sección I: V / F</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-muted);">10 preguntas con respuestas pre-seleccionadas y justificación teórica para cada caso.</p>
+                        </div>
+                        
+                        <div style="background: var(--bg-tertiary); padding: 1.25rem; border-radius: var(--border-radius); border: 1px solid var(--border-color);">
+                            <div style="color: var(--accent-purple); font-size: 1.8rem; margin-bottom: 0.8rem;"><i class="fa-solid fa-keyboard"></i></div>
+                            <h4 style="margin-bottom: 0.5rem; font-family: 'Outfit', sans-serif;">Sección II: Completación</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-muted);">Enunciados completados con respuestas válidas y explicaciones académicas visibles.</p>
+                        </div>
+                        
+                        <div style="background: var(--bg-tertiary); padding: 1.25rem; border-radius: var(--border-radius); border: 1px solid var(--border-color);">
+                            <div style="color: var(--accent-cyan); font-size: 1.8rem; margin-bottom: 0.8rem;"><i class="fa-solid fa-list-check"></i></div>
+                            <h4 style="margin-bottom: 0.5rem; font-family: 'Outfit', sans-serif;">Sección III: Enumeración</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-muted);">Listas teóricas con acordeones expandidos que facilitan la memorización rápida de conceptos.</p>
+                        </div>
+                        
+                        <div style="background: var(--bg-tertiary); padding: 1.25rem; border-radius: var(--border-radius); border: 1px solid var(--border-color);">
+                            <div style="color: var(--accent-purple); font-size: 1.8rem; margin-bottom: 0.8rem;"><i class="fa-solid fa-diagram-project"></i></div>
+                            <h4 style="margin-bottom: 0.5rem; font-family: 'Outfit', sans-serif;">Sección IV: Expositivas</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-muted);">Respuestas de desarrollo completas, ejemplos de código en TypeScript y diagramas UML integrados.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION I: VERDADERO / FALSO -->
+            <section id="section-1" class="content-section">
+                <h2 class="section-title">Sección I: Verdadero o Falso</h2>
+                <p class="section-desc">Instrucciones: Marca con un 1 si la afirmación es verdadera o con un 0 si es falsa. Justifica si es 0.</p>
+                <div class="tf-grid" id="tf-questions-container">
+                    <!-- Dinámicamente cargado por app.js -->
+                </div>
+            </section>
+
+            <!-- SECTION II: COMPLETACIÓN -->
+            <section id="section-2" class="content-section">
+                <h2 class="section-title">Sección II: Completación</h2>
+                <p class="section-desc">Instrucciones: Completa la palabra o frase que falta en cada enunciado para que sea válido.</p>
+                <div class="comp-grid" id="comp-questions-container">
+                    <!-- Dinámicamente cargado por app.js -->
+                </div>
+            </section>
+
+            <!-- SECTION III: ENUMERACIÓN -->
+            <section id="section-3" class="content-section">
+                <h2 class="section-title">Sección III: Enumeración</h2>
+                <p class="section-desc">Instrucciones: Revisa los elementos teóricos solicitados en las clases 01-04.</p>
+                <div class="enum-accordion" id="enum-questions-container">
+                    <!-- Dinámicamente cargado por app.js -->
+                </div>
+            </section>
+
+            <!-- SECTION IV: PREGUNTAS EXPOSITIVAS -->
+            <section id="section-4" class="content-section">
+                <h2 class="section-title">Sección IV: Preguntas Expositivas</h2>
+                <p class="section-desc">Respuestas de desarrollo fundamentadas. Selecciona una pregunta del menú izquierdo para visualizar la respuesta y sus recursos gráficos.</p>
+                
+                <div class="essay-container">
+                    <aside class="essay-menu">
+                        <button class="essay-menu-btn active" data-essay="0">1. Inversión de Dependencias (DIP)</button>
+                        <button class="essay-menu-btn" data-essay="1">2. Ingeniería de Requisitos & IA</button>
+                        <button class="essay-menu-btn" data-essay="2">3. Diagramas UML (E-Commerce)</button>
+                        <button class="essay-menu-btn" data-essay="3">4/5. Caso Práctico (Startup Salud)</button>
+                    </aside>
+                    
+                    <div class="essay-content-panel" id="essay-content-container">
+                        <!-- Dinámicamente cargado por app.js -->
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Carga de Mermaid.js para dibujar diagramas UML en tiempo real -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <script>
+        // Inicializar Mermaid en tema oscuro
+        mermaid.initialize({
+            startOnLoad: false,
+            theme: 'dark',
+            themeVariables: {
+                background: '#121820',
+                primaryColor: '#5c48db',
+                primaryTextColor: '#fff',
+                lineColor: '#00e1d9',
+                secondaryColor: '#0f172a'
+            }
+        });
+    </script>
+    <!-- Carga de la lógica Javascript del cliente -->
+    <script src="app.js"></script>
+</body>
+</html>
